@@ -9,7 +9,6 @@
 [查询余额](https://github.com/animatorx999/lottoAPI-CH/wiki/4.查询余额) <br>
 [转发余额](https://github.com/animatorx999/lottoAPI-CH/wiki/5.转发余额) <br>
 [获得游戏Token](https://github.com/animatorx999/lottoAPI-CH/wiki/6.获得游戏Token) <br>
-
 [执行游戏](https://github.com/animatorx999/lottoAPI-CH/wiki/7.执行游戏) <br>
 [抓取注单或彩池中奖记录](https://github.com/animatorx999/lottoAPI-CH/wiki/8.抓取注单或彩池中奖记录) <br>
 [更换密码](https://github.com/animatorx999/lottoAPI-CH/wiki/9.更换密码) <br>

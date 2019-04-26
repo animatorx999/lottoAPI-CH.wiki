@@ -16,5 +16,5 @@
 ### 过去更新版本:
 <table>
 <tr><th>版本</th><th>日期</th><th>更改</th></tr>
-<tr><td>1.0</td><td>7 July 2017</td><td>开始第一版本</td></tr>
+<tr><td>1.0</td><td>26 April 2019</td><td>开始第一版本</td></tr>
 </table>

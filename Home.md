@@ -3,8 +3,8 @@
 乐门彩票接口是一个可以让第三方快速的对接所有乐门彩票游戏的桥梁。目前使用POST/GET方式以获取参数。
 
 接下来的页面将会讲解如何使用乐门彩票接口。 <br> <br>
-[凭证注册和创作](https://github.com/animatorx999/lottoAPI-CH/wiki/1.凭证注册和创作) <br>
-[方法和密钥](https://github.com/animatorx999/lottoAPI-CH/wiki/2.方法和密钥) <br>
+[凭证注册](https://github.com/animatorx999/lottoAPI-CH/wiki/1.凭证注册) <br>
+[生成加密钥](https://github.com/animatorx999/lottoAPI-CH/wiki/2.生成加密钥) <br>
 [新增玩家](https://github.com/animatorx999/lottoAPI-CH/wiki/3.新增玩家) <br>
 [查询余额](https://github.com/animatorx999/lottoAPI-CH/wiki/4.查询余额) <br>
 [转发余额](https://github.com/animatorx999/lottoAPI-CH/wiki/5.转发余额) <br>

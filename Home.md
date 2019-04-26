@@ -3,15 +3,15 @@
 乐门彩票接口是一个可以让第三方快速的对接所有乐门彩票游戏的桥梁。目前使用POST/GET方式获取参数。
 
 接下来的页面将会讲解如何使用乐门彩票接口。 <br> <br>
-[凭证注册](https://github.com/animatorx999/lottoAPI-CH/wiki/1.凭证注册) <br>
-[生成加密钥](https://github.com/animatorx999/lottoAPI-CH/wiki/2.生成加密钥) <br>
-[新增玩家](https://github.com/animatorx999/lottoAPI-CH/wiki/3.新增玩家) <br>
-[查询余额](https://github.com/animatorx999/lottoAPI-CH/wiki/4.查询余额) <br>
-[转发余额](https://github.com/animatorx999/lottoAPI-CH/wiki/5.转发余额) <br>
-[获得游戏Token](https://github.com/animatorx999/lottoAPI-CH/wiki/6.获得游戏Token) <br>
-[执行游戏](https://github.com/animatorx999/lottoAPI-CH/wiki/7.执行游戏) <br>
-[抓取注单或彩池中奖记录](https://github.com/animatorx999/lottoAPI-CH/wiki/8.抓取注单或彩池中奖记录) <br>
-[更换密码](https://github.com/animatorx999/lottoAPI-CH/wiki/9.更换密码) <br>
+[1.凭证注册](https://github.com/animatorx999/lottoAPI-CH/wiki/1.凭证注册) <br>
+[2.生成加密钥](https://github.com/animatorx999/lottoAPI-CH/wiki/2.生成加密钥) <br>
+[3.新增玩家](https://github.com/animatorx999/lottoAPI-CH/wiki/3.新增玩家) <br>
+[4.查询余额](https://github.com/animatorx999/lottoAPI-CH/wiki/4.查询余额) <br>
+[5.转发余额](https://github.com/animatorx999/lottoAPI-CH/wiki/5.转发余额) <br>
+[6.获得游戏Token](https://github.com/animatorx999/lottoAPI-CH/wiki/6.获得游戏Token) <br>
+[7.执行游戏](https://github.com/animatorx999/lottoAPI-CH/wiki/7.执行游戏) <br>
+[8.抓取注单或彩池中奖记录](https://github.com/animatorx999/lottoAPI-CH/wiki/8.抓取注单或彩池中奖记录) <br>
+[9.更换密码](https://github.com/animatorx999/lottoAPI-CH/wiki/9.更换密码) <br>
 ### 过去更新版本:
 <table>
 <tr><th>版本</th><th>日期</th><th>更改</th></tr>

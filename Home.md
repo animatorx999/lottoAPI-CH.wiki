@@ -12,6 +12,7 @@
 [7.执行游戏](https://github.com/animatorx999/lottoAPI-CH/wiki/7.执行游戏) <br>
 [8.抓取注单或彩池中奖记录](https://github.com/animatorx999/lottoAPI-CH/wiki/8.抓取注单或彩池中奖记录) <br>
 [9.更换密码](https://github.com/animatorx999/lottoAPI-CH/wiki/9.更换密码) <br>
+[10.抓取转发余额记录](https://github.com/animatorx999/lottoAPI-CH/wiki/10.抓取转发余额记录) <br>
 ### 过去更新版本:
 <table>
 <tr><th>版本</th><th>日期</th><th>更改</th></tr>
